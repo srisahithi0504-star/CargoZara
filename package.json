@@ -1,0 +1,14 @@
+{
+  "name": "loadnex-ai",
+  "version": "1.0.0",
+  "description": "LoadNex AI - Intelligent Routing & 3D Cargo Optimization System",
+  "scripts": {
+    "dev:backend": "cd backend && .\\venv\\Scripts\\python -m uvicorn app.main:app --host 127.0.0.1 --port 8000",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev": "concurrently -k -p \"[{name}]\" -n \"BACKEND,FRONTEND\" -c \"blue.bold,red.bold\" \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "start": "npm run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.5"
+  }
+}
